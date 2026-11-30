@@ -236,7 +236,7 @@ p5.save('Plots/p3_doc_pred1.png')
 p6 = CT.Plotter(
     t_doc2,
     {'Susceptible (S)': S_doc2, 'Apathy Syndrome (I)': I_doc2, 'Recovered (R)': R_doc2, 'Deceased / Fatalities (D)': D_doc2},
-    title="Doctors' Prediction 2: Post-Surge 1-Year Forecast (From Day 300)",
+    title="Doctors' Prediction 2: Post-Surge 1-Year Forecast (From Day 200)",
     xlabel='Time (days)',
     ylabel='Population Fraction'
 )
